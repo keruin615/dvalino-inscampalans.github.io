@@ -37,6 +37,7 @@ body {
 }
 
 .navegacio a.actiu { color: var(--primari); }
+.navegacio a:hover{ color: #5b4bff; }
 
 .portada {
   text-align: center;
